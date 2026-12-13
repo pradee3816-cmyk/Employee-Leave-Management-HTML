@@ -41,14 +41,6 @@ employee-leave-management/
 5. Enter the leave details and submit the request.
 6. View and manage leave requests from the dashboard.
 
- Application Screenshots
-
-Add your project screenshots here after uploading them to GitHub.
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-![Leave Application](screenshots/leave-form.png)
-```
 
  Future Enhancements
 - Employee login and authentication.
@@ -60,8 +52,3 @@ Add your project screenshots here after uploading them to GitHub.
  Project Purpose
 This project was developed to improve practical knowledge of front-end web development, including HTML, CSS, JavaScript, DOM manipulation, event handling, form validation, and browser Local Storage.
 
-Developed as a front-end web development project.
-
----
-
-**Note:** This is a front-end demonstration project. Leave requests are stored in browser Local Storage. It does not currently include a backend database or actual manager approval functionality.
